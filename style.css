@@ -78,6 +78,10 @@ navbar button {
   gap: 2px;
   cursor: pointer;
 }
+a{
+  text-decoration: none;
+  color:black
+}
 
 @media screen and (max-width: 480px) {
   .imgcontainer {
